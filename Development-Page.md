@@ -13,4 +13,3 @@ branch that has login, and refinement for UI.
 ##database
 
 branch that has the creation and implementation of database.
-Includes a separate netbeans prj.
